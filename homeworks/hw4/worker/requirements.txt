@@ -1,0 +1,7 @@
+asyncpg
+pandas
+pyarrow
+apscheduler
+numpy
+scipy
+implicit
